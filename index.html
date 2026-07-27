@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <title>shooterengine — dev box</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0c0d0f; overflow: hidden; }
+      canvas { display: block; }
+      #boot {
+        position: fixed; inset: 0; display: grid; place-content: center;
+        font: 700 14px ui-monospace, "SF Mono", Menlo, monospace;
+        letter-spacing: 0.18em; color: #cfd6de; background: #0c0d0f;
+        text-align: center; z-index: 50; cursor: pointer;
+      }
+      #boot small { display: block; margin-top: 14px; opacity: .5; letter-spacing: .1em; font-weight: 400; }
+    </style>
+  </head>
+  <body>
+    <div id="boot">CLICK TO PLAY<small>WASD move · MOUSE look · CLICK fire · R reload · CTRL crouch</small></div>
+    <script type="module" src="/games/dev/main.ts"></script>
+  </body>
+</html>
